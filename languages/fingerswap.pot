@@ -1,0 +1,369 @@
+# Copyright (C) 2024 FingerSwap
+# This file is distributed under the same license as the FingerSwap plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: FingerSwap 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/fingerswap\n"
+"POT-Creation-Date: 2024-01-01T00:00:00+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2024-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: WP-CLI\n"
+"X-Domain: fingerswap\n"
+
+#: admin/class-fingerswap-admin.php
+msgid "Settings saved!"
+msgstr ""
+
+#: admin/class-fingerswap-admin.php
+msgid "Error saving"
+msgstr ""
+
+#: admin/class-fingerswap-admin.php
+msgid "Select cursor"
+msgstr ""
+
+#: admin/class-fingerswap-admin.php
+msgid "Click on the target!"
+msgstr ""
+
+#: admin/class-fingerswap-admin.php
+msgid "Perfect! The hotspot is well calibrated"
+msgstr ""
+
+#: admin/class-fingerswap-admin.php
+msgid "The click fell outside. Adjust the hotspot."
+msgstr ""
+
+#: admin/class-fingerswap-admin.php
+msgid "Please enter your name"
+msgstr ""
+
+#: admin/class-fingerswap-admin.php
+msgid "Please describe what cursor you would like"
+msgstr ""
+
+#: admin/class-fingerswap-admin.php
+msgid "Suggestion sent! Thanks for your idea."
+msgstr ""
+
+#: admin/class-fingerswap-admin.php
+msgid "FingerSwap"
+msgstr ""
+
+#: admin/class-fingerswap-admin.php
+msgid "Settings"
+msgstr ""
+
+#: admin/class-fingerswap-admin.php
+msgid "Security error"
+msgstr ""
+
+#: admin/class-fingerswap-admin.php
+msgid "No permissions"
+msgstr ""
+
+#: admin/class-fingerswap-admin.php
+msgid "Frankenstein hand with stitches"
+msgstr ""
+
+#: admin/class-fingerswap-admin.php
+msgid "Santa Claus hand with red glove"
+msgstr ""
+
+#: admin/class-fingerswap-admin.php
+msgid "Robot Hand robotic hand"
+msgstr ""
+
+#: admin/class-fingerswap-admin.php
+msgid "[FingerSwap] New cursor suggestion on %s"
+msgstr ""
+
+#: admin/class-fingerswap-admin.php
+msgid "Hello! You have received a new cursor suggestion on %s."
+msgstr ""
+
+#: admin/class-fingerswap-admin.php
+msgid "Name: %s"
+msgstr ""
+
+#: admin/class-fingerswap-admin.php
+msgid "Email: %s"
+msgstr ""
+
+#: admin/class-fingerswap-admin.php
+msgid "Cursor suggestion:"
+msgstr ""
+
+#: admin/class-fingerswap-admin.php
+msgid "Sent from: %s"
+msgstr ""
+
+#: admin/class-fingerswap-admin.php
+msgid "Plugin: FingerSwap"
+msgstr ""
+
+#: admin/class-fingerswap-admin.php
+msgid "Error sending email. Please try again."
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Save Changes"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "General"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Cursors"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Display"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Schedule"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Playground"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "General Settings"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Enable or disable the plugin and select the active cursor."
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Enable FingerSwap"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Enable custom cursors on your site."
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Active Cursor"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Select the cursor that will be displayed on your site."
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Cursor Size"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Adjust cursor size (50% - 200%)."
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Cursor Management"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Configure the hotspot and properties of each cursor."
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Hotspot X:"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Hotspot Y:"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "%1$s - %2$s"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Missing a cursor?"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Tell us what cursor you would like us to prepare and we will consider it for future versions."
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Your name"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Your email (optional)"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "you@email.com"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "What cursor would you like?"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "E.g.: I would like a zombie cursor, or a robot hand..."
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Send Suggestion"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Display Options"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Configure where and when the custom cursor is displayed."
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Apply To"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Select where the custom cursor will be applied."
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Entire website"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Specific pages"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Specific elements (CSS selector)"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Select Pages"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Choose on which pages the cursor will be displayed."
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "CSS Selector"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Enter CSS selectors separated by commas. E.g.: .my-class, #my-id, button"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Pointer Cursor Elements"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "CSS selectors where the cursor will change to pointer mode (pointing hand)."
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Date Scheduling"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Schedule cursors to appear automatically on specific dates."
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Enable Scheduling"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "When active, scheduled cursors will automatically activate on their dates."
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Cursor"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Enable Schedule"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Start Date (MM-DD)"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "End Date (MM-DD)"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Example: For Santa Claus to appear at Christmas, enable its schedule and set \"12-01\" as start and \"12-31\" as end."
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Cursor Playground"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Test the cursor and adjust the hotspot for precise clicking."
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Cursor to test:"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Test your cursor here!"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Move your mouse around this area to see how your custom cursor behaves."
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Example Button"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Test Link"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Text field"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Click on the center of the target to verify the hotspot:"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "How to use:"
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Select the cursor you want to test."
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Move your mouse around the simulated screen."
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Try to click on the exact center of the target."
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "If the click does not land in the center, adjust the hotspot values (X, Y)."
+msgstr ""
+
+#: admin/partials/fingerswap-admin-display.php
+msgid "Repeat until the click is precise. Save changes!"
+msgstr ""
